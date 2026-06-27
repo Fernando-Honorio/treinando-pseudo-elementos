@@ -1,0 +1,28 @@
+/*pseudo-elementos sao elementos que permitem estilizar partes específicas de um elemento HTML, como o início ou o final de um elemento */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    color: blue;
+}
+
+/*O pseudo-elemento ::after é inserido após o conteúdo do elemento */
+p::after {
+    content: "😎";
+}
+
+/*O pseudo-elemento ::before é inserido antes do conteúdo do elemento*/
+p::before {
+    content: "➡️";
+}
+
+/*O pseudo-elemento ::placeholder é inserido dentro do placeholder do elemento,*/
+input::placeholder {
+    color: red;
+    font-size: 16px;
+}
